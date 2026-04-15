@@ -1,0 +1,119 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  transition: opacity 0.2s;
+}
+
+.item.completed {
+  opacity: 0.55;
+}
+
+.checkbox {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  accent-color: #6366f1;
+  cursor: pointer;
+}
+
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.completed .title {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.desc {
+  font-size: 0.8rem;
+  color: #6b7280;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.actions {
+  display: flex;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.btnEdit,
+.btnDelete {
+  padding: 0.3rem 0.65rem;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+}
+
+.btnEdit {
+  background: #f3f4f6;
+  color: #374151;
+  border-color: #e5e7eb;
+}
+.btnEdit:hover { background: #e5e7eb; }
+
+.btnDelete {
+  background: #fef2f2;
+  color: #dc2626;
+  border-color: #fecaca;
+}
+.btnDelete:hover { background: #fee2e2; }
+
+/* Edit mode */
+.editInput {
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  outline: none;
+  margin-bottom: 0.4rem;
+}
+.editInput:focus { border-color: #6366f1; }
+
+.editActions {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.2rem;
+}
+
+.btnSave {
+  padding: 0.35rem 0.8rem;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.btnSave:hover { background: #4f46e5; }
+
+.btnCancel {
+  padding: 0.35rem 0.8rem;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  border-radius: 5px;
+  font-size: 0.82rem;
+}
+.btnCancel:hover { background: #e5e7eb; }
